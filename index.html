@@ -554,7 +554,7 @@ footer{background:#0f0d09;color:rgba(251,247,238,.7);padding:56px 0 30px;font-si
       <ul class="rows">
         <li><svg aria-hidden="true"><use href="#pin"/></svg><div><b>Find us</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Geraldine+Berry+Barn+Bakery+%26+Cafe+76+Talbot+Street+Geraldine" target="_blank" rel="noopener">76 Talbot Street, Geraldine 7930<br>Four Peaks Plaza, beside the cinema</a></div></li>
         <li><svg aria-hidden="true"><use href="#phone"/></svg><div><b>Phone</b><a href="tel:+6436939900">03 693 9900</a></div></li>
-        <li><svg aria-hidden="true"><use href="#mail"/></svg><div><b>Email</b><a href="#" data-gmail data-user="berrybarn17" data-domain="gmail.com" data-su="Enquiry%20for%20the%20Berry%20Barn" data-body="Hi%20Berry%20Barn%20team%2C%0A%0A"><span data-eml>Email the Berry Barn</span></a></div></li>
+        <li><svg aria-hidden="true"><use href="#mail"/></svg><div><b>Email</b><a href="mailto:berrybarn17@gmail.com?subject=Enquiry%20for%20the%20Berry%20Barn&amp;body=Hi%20Berry%20Barn%20team%2C%0D%0A%0D%0A"><span data-eml>berrybarn17&#64;gmail.com</span></a></div></li>
         <li><svg aria-hidden="true"><use href="#clock"/></svg><div><b>Hours</b><span class="hours"><span>Every day</span><span>7am to 2:30pm</span><span>Breakfast</span><span>7am to 1pm</span></span></div></li>
       </ul>
       <div class="socials">
@@ -565,7 +565,7 @@ footer{background:#0f0d09;color:rgba(251,247,238,.7);padding:56px 0 30px;font-si
       <h3>Call or email the Barn</h3>
       <p>Questions about the menu, a bigger order, or checking we're open? We're happy to help.</p>
       <a class="btn btn-gold" href="tel:+6436939900"><svg aria-hidden="true"><use href="#phone"/></svg>Call 03 693 9900</a>
-      <a class="btn btn-ghost" href="#" data-gmail data-user="berrybarn17" data-domain="gmail.com" data-su="Enquiry%20for%20the%20Berry%20Barn" data-body="Hi%20Berry%20Barn%20team%2C%0A%0A"><svg aria-hidden="true"><use href="#mail"/></svg>Email us</a>
+      <a class="btn btn-ghost" href="mailto:berrybarn17@gmail.com?subject=Enquiry%20for%20the%20Berry%20Barn&amp;body=Hi%20Berry%20Barn%20team%2C%0D%0A%0D%0A"><svg aria-hidden="true"><use href="#mail"/></svg>Email us</a>
     </div>
   </div>
 </section>
@@ -626,12 +626,6 @@ footer{background:#0f0d09;color:rgba(251,247,238,.7);padding:56px 0 30px;font-si
     setInterval(function(){slides[i].classList.remove('on');i=(i+1)%slides.length;slides[i].classList.add('on');},6000);
   }
 
-  document.querySelectorAll('a[data-gmail]').forEach(function(a){
-    var to=a.getAttribute('data-user')+'@'+a.getAttribute('data-domain');
-    a.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+'&su='+(a.getAttribute('data-su')||'')+'&body='+(a.getAttribute('data-body')||'');
-    a.target='_blank';a.rel='noopener';
-    var e=a.querySelector('[data-eml]'); if(e) e.textContent=to;
-  });
 })();
 </script>
 </body>
